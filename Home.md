@@ -1,4 +1,3 @@
 Welcome to the pidgey wiki!
 
-###/usr/bin/ld: error: cannot find -lncurses
-sudo apt-get install lib32ncurses5-dev  
+![](https://pp.vk.me/c630725/v630725355/542f0/BO3xzkOFWyc.jpg)
